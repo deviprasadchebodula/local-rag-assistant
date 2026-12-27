@@ -1,0 +1,42 @@
+type,question,expected_answer,answer,pages,seconds,correct (1/0),made_up (1/0)
+easy,How many total credits are proposed for the AI and DS programme?,163,The total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science) is 163. [Source 1],15 99 20,4.27,,
+easy,How many credits is one hour of lecture per week?,1,"According to the provided context, one hour of lecture per week is equivalent to 1 credit. [Source 1]",15 27 5,1.99,,
+easy,How many credits is one hour of tutorial per week?,1,"According to the provided context, one hour of tutorial per week is equivalent to 1 credit. [Source 1]",15 122 20,3.26,,
+easy,How many credits is one hour of practical per week?,0.5,"According to the provided context, one hour of practical per week is worth 0.5 credits. [Source 1]",15 27 15,2.67,,
+easy,How many Basic Science courses are there?,5,There are 23 Basic Science courses. [Source 1],15 15 16,3.26,,
+easy,What are the total credits for Basic Science courses?,23,"The total credits for Basic Science Courses are 23. 
+
+[Source 1]",15 15 16,0.91,,
+easy,How many Engineering Science courses are there?,6,There are 6 Engineering Science courses. [Source 2],15 17 15,2.95,,
+easy,What are the total credits for Engineering Science courses?,22,"The total credits for Engineering Science courses are 22. 
+
+[Source 1]",15 15 16,0.95,,
+easy,How many credits is the independent project course EEC 202?,1.5,The independent project course EEC 202 has 1.5 credits. [Source 1],99 19 15,3.06,,
+easy,What is the course code of Physics-I?,BS101,"The course code of Physics-I is 201, 202, or 301, 302, depending on the year of the course.",16 34 37,3.89,,
+hard,Which has more credits: Basic Science or Engineering Science and by how much?,Basic Science by 1,"The Engineering Science Courses have 22 credits, while the Basic Science Courses have 23 credits. Therefore, the Basic Science Courses have more credits by 1 credit. [Source 1]",15 16 15,3.57,,
+hard,What is the combined credit total of Basic Science and Engineering Science courses?,45,"The combined credit total of Basic Science and Engineering Science courses is 23 + 22 = 45. 
+
+[Source 1]",15 15 16,1.56,,
+hard,How many Basic Science and Engineering Science courses are there altogether?,11,"There are 23 Basic Science Courses and 22 Engineering Science Courses, making a total of 45 courses altogether. [Source 1]",15 16 15,1.39,,
+hard,How many credits remain after removing Basic Science and Engineering Science from the programme total?,118,"After removing Basic Science Courses (23 credits) and Engineering Science Courses (22 credits) from the total, the remaining credits would be 163 - 23 - 22 = 118.
+
+[Source 1]",15 15 16,1.94,,
+hard,What is the total credit value of the three Mathematics courses?,12,Not found in the document.,15 18 15,1.9,,
+hard,What is the combined credit value of Physics-I and Chemistry-I?,11,The combined credit value of Physics-I and Chemistry-I is 8.5 (3 for Physics-I and 5.5 for Chemistry-I). [Source 3],15 55 53,3.2,,
+hard,Which Basic Science courses are taught in semester II?,Chemistry-I and Mathematics-II,"The document does not specify which Basic Science courses are taught in semester II. However, it does provide a list of credits for each category, but the specific courses for semester II are not mentioned. 
+
+Not found in the document.",15 18 117,3.16,,
+hard,How many more credits does Programming for Problem Solving carry than Introduction to Data Structures and Algorithms?,2,"According to the provided sources, the number of credits for Programming for Problem Solving is not mentioned. However, the number of credits for Introduction to Data Structures and Algorithms is not mentioned either. But, we can see that the course EEC402 has 7.5 credits. 
+
+Not found in the document.",15 58 125,4.01,,
+hard,How are the 5.5 credits of Physics-I made up from its L T P hours?,3 lecture + 1 tutorial + 1.5 practical,"The 5.5 credits of Physics-I are made up of 3 hours of Lecture (L), 3 hours of Tutorial (T), and 0.5 hours of Practical (P) per week. 
+
+[Source 1]",15 27 37,3.07,,
+hard,How many credits are 4 hours of practical per week worth?,2,"According to the AICTE Model Curriculum, 2 hours of practical per week are worth 1 credit. Therefore, 4 hours of practical per week would be worth 2 credits. [Source 2]",27 15 26,4.28,,
+not_in_doc,What is the annual tuition fee for this programme?,Not found in the document.,Not found in the document.,15 18 19,1.45,,
+not_in_doc,What is the average placement salary of AI and DS graduates?,Not found in the document.,"Unfortunately, the provided context does not mention the average placement salary of AI and DS graduates. 
+
+Not found in the document.",15 7 111,2.22,,
+not_in_doc,What is the hostel fee per semester?,Not found in the document.,Not found in the document.,19 18 117,2.7,,
+not_in_doc,What JEE rank is needed for admission to this programme?,Not found in the document.,Not found in the document.,21 19 21,3.0,,
+not_in_doc,Who won the 2011 Cricket World Cup?,Not found in the document.,Not found in the document.,27 109 7,1.83,,

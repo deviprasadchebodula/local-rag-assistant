@@ -1,0 +1,26 @@
+type,question,expected_answer
+easy,How many total credits are proposed for the AI and DS programme?,163
+easy,How many credits is one hour of lecture per week?,1
+easy,How many credits is one hour of tutorial per week?,1
+easy,How many credits is one hour of practical per week?,0.5
+easy,How many Basic Science courses are there?,5
+easy,What are the total credits for Basic Science courses?,23
+easy,How many Engineering Science courses are there?,6
+easy,What are the total credits for Engineering Science courses?,22
+easy,How many credits is the independent project course EEC 202?,1.5
+easy,What is the course code of Physics-I?,BS101
+hard,Which has more credits: Basic Science or Engineering Science and by how much?,Basic Science by 1
+hard,What is the combined credit total of Basic Science and Engineering Science courses?,45
+hard,How many Basic Science and Engineering Science courses are there altogether?,11
+hard,How many credits remain after removing Basic Science and Engineering Science from the programme total?,118
+hard,What is the total credit value of the three Mathematics courses?,12
+hard,What is the combined credit value of Physics-I and Chemistry-I?,11
+hard,Which Basic Science courses are taught in semester II?,Chemistry-I and Mathematics-II
+hard,How many more credits does Programming for Problem Solving carry than Introduction to Data Structures and Algorithms?,2
+hard,How are the 5.5 credits of Physics-I made up from its L T P hours?,3 lecture + 1 tutorial + 1.5 practical
+hard,How many credits are 4 hours of practical per week worth?,2
+not_in_doc,What is the annual tuition fee for this programme?,Not found in the document.
+not_in_doc,What is the average placement salary of AI and DS graduates?,Not found in the document.
+not_in_doc,What is the hostel fee per semester?,Not found in the document.
+not_in_doc,What JEE rank is needed for admission to this programme?,Not found in the document.
+not_in_doc,Who won the 2011 Cricket World Cup?,Not found in the document.
